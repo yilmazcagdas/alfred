@@ -17,7 +17,28 @@ Bu dosya, depoyu açan kodlama yardımcısı içindir (Claude Code, Cursor, Code
 Sırayla ilerle; her adımın sonunda doğrulamayı yap, sonra devam et.
 
 ### 0. Hazırlık
-- `node --version` 20 ya da üstü olmalı. `npm install` koş.
+
+**Çalıştığın yer.** Kurulum kişinin kendi bilgisayarında yapılır: Figma geliştirme plugin'ini yalnızca bilgisayardaki bir klasörden yükler. Komut koşamıyorsan ya da dosya yazamıyorsan (sohbet penceresi) veya bulutta çalışıyorsan kişiye açıkça söyle: "Bunu ancak bilgisayarında çalışan bir yapay zekâ aracıyla (Claude Code, Cursor, Codex) kurabilirim." Devam etme.
+
+**Depo.** Kişi yalnızca bağlantıyı verdiyse depoyu indir ve o klasörde çalış:
+
+```
+git clone https://github.com/yilmazcagdas/alfred.git ~/Alfred
+```
+
+- Klasör zaten varsa yeniden indirme; içinde `git pull` koş.
+- Mac'te git yoksa komut Apple'ın "komut satırı geliştirici araçları" penceresini açar. Kişiye **Yükle**'ye basmasını ve bitince haber vermesini söyle. Windows'ta git git-scm.com'dan kurulur.
+- Git kurulamıyorsa ZIP yolunu tarif et: depo sayfası → yeşil **Code** → **Download ZIP** → ZIP'i aç → klasörü bu araçta aç.
+
+**Node.js.** `node --version` 20 ya da üstü olmalı. Yoksa ya da eskiyse:
+- Homebrew varsa (`brew --version`) `brew install node` ile kendin kur.
+- Yoksa kişiye tarif et: nodejs.org → **LTS** sürümünü indir → kurulum dosyasını aç, adımları onayla → bu aracı kapatıp yeniden aç (yeni terminal Node'u görsün).
+- Kişinin onayı olmadan yönetici parolası (`sudo`) isteyen komut koşma.
+
+**Figma.** Kişiye baştan sor: Figma **masaüstü** uygulaması var mı (figma.com/downloads)? Tarayıcıdaki Figma geliştirme plugin'i yükleyemez; son adımda takılmasın.
+
+Sonra:
+- `npm install` koş.
 - `npm test` ve `npm run build` koş: ikisi de temiz olmalı. Bu, depo sağlam demektir (henüz `company/` yok, plugin "kurulmamış" derlenir).
 
 ### 1. Şirket ve plugin

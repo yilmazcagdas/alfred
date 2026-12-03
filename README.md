@@ -8,9 +8,11 @@ Alfred bir şirketin tasarım ekibi için yazıldı. Bu depo onun **içi boş** 
 
 ## Kurulum
 
-1. Depoyu indir, klasörü yapay zekâ aracında aç.
-2. Ona şunu söyle: **"AGENTS.md'yi oku ve Alfred'i şirketim için kur."**
-3. Sorduğu soruları yanıtla. İşi bitince plugin'i derler ve Figma'ya nasıl ekleyeceğini söyler.
+1. Bilgisayarında çalışan bir yapay zekâ aracı aç: **Claude Code**, **Cursor** ya da **Codex**. Sohbet pencereleri (ChatGPT, Claude sohbeti) olmaz; plugin senin bilgisayarına kurulmalı.
+2. Ona şunu yaz: **"https://github.com/yilmazcagdas/alfred deposundaki AGENTS.md'yi oku ve Alfred'i şirketim için kur."** Depoyu kendisi indirir.
+3. Sorduğu soruları yanıtla. Gerekirse Node.js kurdurur. İşi bitince plugin'i derler ve Figma **masaüstü** uygulamasına nasıl ekleyeceğini söyler.
+
+Git ile uğraşmak istemezsen: bu sayfada yeşil **Code** → **Download ZIP**, ZIP'i aç, klasörü yapay zekâ aracında aç ve 2. adımdaki cümleyi yaz.
 
 Yapay zekâ kullanmadan denemek için: `npm install && npm run build`, sonra Figma masaüstü uygulamasında **Plugins → Development → Import plugin from manifest…** ile `manifest.json` dosyasını seç. Kurulum istemeyen araçlar hemen çalışır.
 
