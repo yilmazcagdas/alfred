@@ -1,0 +1,19 @@
+{
+  "source": { "kind": "file", "file": "products.csv" },
+  "columns": {
+    "name": "Ürün Adı",
+    "seller": "Satıcı",
+    "price": "Fiyat",
+    "oldPrice": "Eski Fiyat",
+    "image": "Görsel",
+    "category": "Kategori",
+    "rating": "Puan",
+    "reviewCount": "Yorum Sayısı"
+  },
+  "imageDomains": [],
+  "cacheHours": 24,
+  "fields": {
+    "orderNumber": "7########",
+    "couponWords": ["ORNEK", "SEPET", "HOSGELDIN"]
+  }
+}

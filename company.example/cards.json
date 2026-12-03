@@ -1,0 +1,17 @@
+{
+  "cards": [
+    {
+      "component": "Ürün Kartı",
+      "fields": {
+        "name": { "layer": "Ürün Adı" },
+        "seller": { "layer": "Satıcı" },
+        "price": { "layer": "Fiyat", "template": "{} TL" },
+        "oldPrice": { "layer": "Eski Fiyat", "template": "{} TL", "hideWhenEmpty": true },
+        "image": { "layer": "Görsel" },
+        "rating": { "property": "Puan" },
+        "reviewCount": { "layer": "Yorum Sayısı", "template": "({})" },
+        "Kargo": { "property": "Ücretsiz Kargo" }
+      }
+    }
+  ]
+}

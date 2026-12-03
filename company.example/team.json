@@ -1,0 +1,51 @@
+{
+  "admins": [
+    "Çağla Yıldız",
+    "Hüsnü Özkan"
+  ],
+  "profileNames": {
+    "Husnu": "Hüsnü Özkan",
+    "deniz.aktan": "Deniz Aktan"
+  },
+  "members": [
+    {
+      "name": "Çağla Yıldız"
+    },
+    {
+      "name": "Hüsnü Özkan"
+    },
+    {
+      "name": "Deniz Aktan"
+    }
+  ],
+  "mentor": {
+    "name": "Hüsnü Özkan",
+    "lines": {
+      "text": "Metinler tertemiz. Eline sağlık.",
+      "dates": "Tarihlerin hepsi güncel.",
+      "tokens": "Bütün değerler sisteme bağlı.",
+      "detached": "Koparılmış bileşen kalmadı.",
+      "cleanup": "Dosya derli toplu.",
+      "imagediet": "Görseller hafifledi.",
+      "quarantine": "Sistem dışı bağ kalmadı."
+    },
+    "game": {
+      "open": [
+        "Hazırsan başlayalım.",
+        "Bir el daha?"
+      ],
+      "win": [
+        "Tebrikler, bu el senin.",
+        "İyi oynadın."
+      ],
+      "loss": [
+        "Bu el benim.",
+        "Bir dahaki sefere."
+      ],
+      "draw": [
+        "Berabere.",
+        "Kimse kazanmadı."
+      ]
+    }
+  }
+}

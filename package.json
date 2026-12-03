@@ -1,0 +1,53 @@
+{
+  "name": "alfred-open",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Tasarımcının alet çantası: Figma dosyasındaki bayat ya da hatalı bilgiyi bulur ve düzeltir. Şirket bilgisi kurulumla gelir.",
+  "type": "module",
+  "scripts": {
+    "configure": "node scripts/configure.mjs",
+    "prebuild": "node scripts/configure.mjs && node scripts/png-worker.mjs",
+    "build": "build-figma-plugin --typecheck --minify",
+    "prewatch": "node scripts/configure.mjs && node scripts/png-worker.mjs",
+    "watch": "build-figma-plugin --typecheck --watch",
+    "pretest": "node scripts/configure.mjs && node scripts/png-worker.mjs",
+    "test": "vitest run",
+    "words": "node scripts/words.mjs",
+    "leak-check": "node scripts/leak-check.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "@create-figma-plugin/ui": "4.0.3",
+    "@create-figma-plugin/utilities": "4.0.3",
+    "preact": "10.29.8",
+    "upng-js": "2.1.0"
+  },
+  "devDependencies": {
+    "@create-figma-plugin/build": "4.0.3",
+    "@create-figma-plugin/tsconfig": "4.0.3",
+    "@figma/plugin-typings": "1.142.0",
+    "@types/upng-js": "2.1.5",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  },
+  "figma-plugin": {
+    "editorType": [
+      "figma"
+    ],
+    "id": "alfred-open",
+    "name": "Alfred",
+    "documentAccess": "dynamic-page",
+    "permissions": [
+      "teamlibrary",
+      "currentuser"
+    ],
+    "networkAccess": {
+      "allowedDomains": [
+        "none"
+      ]
+    },
+    "main": "src/main.ts",
+    "ui": "src/ui.tsx"
+  },
+  "license": "MIT"
+}

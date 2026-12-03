@@ -1,0 +1,9 @@
+node_modules/
+build/
+manifest.json
+*.css.d.ts
+.DS_Store
+# Şirket ayarı ve ondan üretilenler: depoya girmez
+company/
+src/config/generated.ts
+src/ui/png-worker-code.ts

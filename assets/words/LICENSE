@@ -1,0 +1,13 @@
+Word lists in this folder
+
+tr_valid.tsv and en_50k.txt are derived from hermitdave/FrequencyWords
+(https://github.com/hermitdave/FrequencyWords), built from the OpenSubtitles
+2018 corpus, and are licensed under Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes: the Turkish list keeps only words seen at least 3 times and adds a
+morphological validity tag per word produced with Zemberek-NLP
+(scripts/zemberek/). src/lib/tr-words.ts is generated from these lists by
+scripts/words.mjs and is distributed under the same CC BY-SA 4.0 terms.
+
+ek.txt is a small hand-written supplement and is released under the same terms.

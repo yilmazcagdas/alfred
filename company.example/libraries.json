@@ -1,0 +1,34 @@
+{
+  "libraries": [
+    {
+      "role": "tokens",
+      "name": "[Library] Temel",
+      "label": "Temel",
+      "fileKey": "ORNEKtokensDOSYAKIMLIGI01"
+    },
+    {
+      "role": "components",
+      "name": "[Library] Kit - Web",
+      "label": "Kit – Web",
+      "fileKey": "ORNEKkitwebDOSYAKIMLIGI02"
+    },
+    {
+      "role": "utilities",
+      "name": "[Library] Yardımcılar",
+      "label": "Yardımcılar",
+      "fileKey": "ORNEKyardimciDOSYAKIMLIGI3",
+      "variables": true
+    }
+  ],
+  "rules": {
+    "radiusRules": true,
+    "roleRules": true,
+    "surfaceRule": true,
+    "skipComponents": [
+      "sayfa başlığı"
+    ],
+    "themedComponents": [
+      "kampanya vitrini"
+    ]
+  }
+}

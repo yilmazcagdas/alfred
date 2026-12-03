@@ -1,0 +1,5 @@
+{
+  "company": "Örnek Market",
+  "plugin": { "id": "alfred-ornek-market", "name": "Alfred" },
+  "supabase": null
+}

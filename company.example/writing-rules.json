@@ -1,0 +1,35 @@
+{
+  "product": "Türkiye'de kurgusal bir market alışverişi uygulaması",
+  "brands": [
+    "ÖrnekPay",
+    "k12"
+  ],
+  "extraWords": [
+    "sepette",
+    "taksit",
+    "kupon"
+  ],
+  "phrases": [
+    "sepete ekle",
+    "sepete git",
+    "hemen al",
+    "satın al",
+    "giriş yap",
+    "üye ol",
+    "tümünü gör",
+    "ödemeye geç",
+    "alışverişe devam et"
+  ],
+  "style": {
+    "informalAddress": true,
+    "buttonTitleCase": true,
+    "messageSentenceCase": true
+  },
+  "examples": [
+    "Sepetine eklediğin ürünler burada görünür.",
+    "Siparişin yola çıktı",
+    "Kupon kodunu gir",
+    "Sepete Ekle",
+    "Tümünü Gör"
+  ]
+}
